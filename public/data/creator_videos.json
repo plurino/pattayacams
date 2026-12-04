@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T15:48:14.146Z",
-  "total_videos": 105,
+  "last_updated": "2026-12-04T23:00:06.799Z",
+  "total_videos": 104,
   "videos": [
     {
       "id": "djdn4pP6lME",
@@ -1041,16 +1041,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/Hjv4xNicdFA/hqdefault.jpg",
       "published_at": "2026-11-28T00:00:12+00:00",
       "url": "https://www.youtube.com/watch?v=Hjv4xNicdFA"
-    },
-    {
-      "id": "gC7vj3pKSG8",
-      "title": "The Mac TV Network is only GROWING whether you like it or not!",
-      "channel_name": "Mac TV",
-      "channel_slug": "mac-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gC7vj3pKSG8/hqdefault.jpg",
-      "published_at": "2026-11-27T17:09:41+00:00",
-      "url": "https://www.youtube.com/watch?v=gC7vj3pKSG8"
     }
   ]
 }
