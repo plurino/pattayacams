@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-04T23:00:06.799Z",
-  "total_videos": 104,
+  "last_updated": "2026-12-05T04:12:53.247Z",
+  "total_videos": 103,
   "videos": [
+    {
+      "id": "gG4JewprurM",
+      "title": "【4K HDR】Bangkok Huai Khwang Area 🇹🇭 Shopping Street & Night Market Walk",
+      "channel_name": "JWINTHAI",
+      "channel_slug": "jwinthai",
+      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i4.ytimg.com/vi/gG4JewprurM/hqdefault.jpg",
+      "published_at": "2026-12-05T00:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=gG4JewprurM"
+    },
     {
       "id": "djdn4pP6lME",
       "title": "2026年12月4日 タイ パタヤ レート 両替 Exchange amount  2569 December 4th #shorts",
@@ -1021,26 +1031,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/Ij-IjOYhb3Q/hqdefault.jpg",
       "published_at": "2026-11-28T07:30:39+00:00",
       "url": "https://www.youtube.com/watch?v=Ij-IjOYhb3Q"
-    },
-    {
-      "id": "3Fjcqs36iBY",
-      "title": "I HAVE DONE IT AGAIN",
-      "channel_name": "Trae Badd TV",
-      "channel_slug": "trae-badd-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/3Fjcqs36iBY/hqdefault.jpg",
-      "published_at": "2026-11-28T00:12:47+00:00",
-      "url": "https://www.youtube.com/watch?v=3Fjcqs36iBY"
-    },
-    {
-      "id": "Hjv4xNicdFA",
-      "title": "【4K HDR】Bangkok Silom Nightlife Area Walk 🇹🇭 Thaniya Japan Days 2026",
-      "channel_name": "JWINTHAI",
-      "channel_slug": "jwinthai",
-      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/Hjv4xNicdFA/hqdefault.jpg",
-      "published_at": "2026-11-28T00:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=Hjv4xNicdFA"
     }
   ]
 }
