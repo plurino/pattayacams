@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T03:31:21.751Z",
-  "total_videos": 98,
+  "last_updated": "2026-12-06T05:57:33.617Z",
+  "total_videos": 96,
   "videos": [
     {
       "id": "kWogVBADQws",
@@ -961,26 +961,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/BoeHGsrxG4I/hqdefault.jpg",
       "published_at": "2026-11-29T06:00:30+00:00",
       "url": "https://www.youtube.com/watch?v=BoeHGsrxG4I"
-    },
-    {
-      "id": "xt7iIxCkC2E",
-      "title": "How to ACTUALLY go to Koh Kood and is it worth it?!",
-      "channel_name": "Mac TV",
-      "channel_slug": "mac-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/xt7iIxCkC2E/hqdefault.jpg",
-      "published_at": "2026-11-29T04:37:57+00:00",
-      "url": "https://www.youtube.com/watch?v=xt7iIxCkC2E"
-    },
-    {
-      "id": "zS3iEGFbn9M",
-      "title": "what time will I arrive back in Jomtien, let's play a game who will guess right",
-      "channel_name": "Welsh Boy Webby",
-      "channel_slug": "welsh-boy-webby",
-      "channel_avatar": "https://yt3.googleusercontent.com/1wL2fKxZy6Mxi5KZgy_5FU09HIwBXyr-AMsXIlo5C5buRKPJoGor75e_KNbzqD4oyP4n6Qqr=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/zS3iEGFbn9M/hqdefault.jpg",
-      "published_at": "2026-11-29T04:10:42+00:00",
-      "url": "https://www.youtube.com/watch?v=zS3iEGFbn9M"
     }
   ]
 }
