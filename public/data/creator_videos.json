@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-06T22:46:46.465Z",
-  "total_videos": 95,
+  "last_updated": "2026-12-07T04:01:23.677Z",
+  "total_videos": 96,
   "videos": [
+    {
+      "id": "IJQGtYO4wLs",
+      "title": "THAILAND NEWS LATEST UPDATE (7 December 2026) in English from Fabulous Radio Pattaya",
+      "channel_name": "Fabulous Pattaya",
+      "channel_slug": "fabulous-pattaya",
+      "channel_avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kPG_DbiOWTBNwUUiepocpGOBrtTV781UaES92xL50vPxg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/IJQGtYO4wLs/hqdefault.jpg",
+      "published_at": "2026-12-07T02:00:28+00:00",
+      "url": "https://www.youtube.com/watch?v=IJQGtYO4wLs"
+    },
+    {
+      "id": "xzF0f43gvts",
+      "title": "MIRACLE 15th-Floor Fall Survival, Airport Queue Chaos & Tomorrowland 2026! | Pattaya News",
+      "channel_name": "Buzzin Pattaya",
+      "channel_slug": "buzzin-pattaya",
+      "channel_avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nUp8SB8KN3NvJvUA_3DilXu6v2Qp_M0Tb3AL54jjLlPm0=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/xzF0f43gvts/hqdefault.jpg",
+      "published_at": "2026-12-07T02:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=xzF0f43gvts"
+    },
+    {
+      "id": "5WCWDHC5MS0",
+      "title": "【4K HDR】Bangkok Pratunam Shopping Area Walk 🇹🇭 Erawan Shrine to Platinum Mall",
+      "channel_name": "JWINTHAI",
+      "channel_slug": "jwinthai",
+      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/5WCWDHC5MS0/hqdefault.jpg",
+      "published_at": "2026-12-07T00:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=5WCWDHC5MS0"
+    },
     {
       "id": "albghM1iEFI",
       "title": "WTF Is Going On With AI",
@@ -9,7 +39,7 @@
       "channel_slug": "trae-badd-tv",
       "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
       "thumbnail_url": "https://i2.ytimg.com/vi/albghM1iEFI/hqdefault.jpg",
-      "published_at": "2026-12-06T14:51:12+00:00",
+      "published_at": "2026-12-06T23:35:40+00:00",
       "url": "https://www.youtube.com/watch?v=albghM1iEFI"
     },
     {
@@ -931,26 +961,6 @@
       "thumbnail_url": "https://i4.ytimg.com/vi/ofLgvxzI3qg/hqdefault.jpg",
       "published_at": "2026-11-30T06:27:59+00:00",
       "url": "https://www.youtube.com/watch?v=ofLgvxzI3qg"
-    },
-    {
-      "id": "THlU8898U70",
-      "title": "Pattaya & Thailand News Update: TukCom Ground Floor Closes, Gold Drops & Beach Police Checks",
-      "channel_name": "Buzzin Pattaya",
-      "channel_slug": "buzzin-pattaya",
-      "channel_avatar": "https://yt3.googleusercontent.com/ytc/AIdro_nUp8SB8KN3NvJvUA_3DilXu6v2Qp_M0Tb3AL54jjLlPm0=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/THlU8898U70/hqdefault.jpg",
-      "published_at": "2026-11-30T02:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=THlU8898U70"
-    },
-    {
-      "id": "VXZFTVXALPE",
-      "title": "THAILAND NEWS LATEST UPDATE (30 November 2026) in English from Fabulous Radio Pattaya",
-      "channel_name": "Fabulous Pattaya",
-      "channel_slug": "fabulous-pattaya",
-      "channel_avatar": "https://yt3.googleusercontent.com/ytc/AIdro_kPG_DbiOWTBNwUUiepocpGOBrtTV781UaES92xL50vPxg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/VXZFTVXALPE/hqdefault.jpg",
-      "published_at": "2026-11-30T02:00:06+00:00",
-      "url": "https://www.youtube.com/watch?v=VXZFTVXALPE"
     }
   ]
 }
