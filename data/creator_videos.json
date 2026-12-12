@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-11T13:50:01.363Z",
-  "total_videos": 86,
+  "last_updated": "2026-12-12T00:12:28.565Z",
+  "total_videos": 88,
   "videos": [
+    {
+      "id": "rBBTsMeqjak",
+      "title": "【4K HDR】Bangkok Sathorn & Silom Area Walk 🇹🇭 Chong Nonsi to Sala Daeng",
+      "channel_name": "JWINTHAI",
+      "channel_slug": "jwinthai",
+      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/rBBTsMeqjak/hqdefault.jpg",
+      "published_at": "2026-12-12T00:00:33+00:00",
+      "url": "https://www.youtube.com/watch?v=rBBTsMeqjak"
+    },
+    {
+      "id": "26EvaGwVYXQ",
+      "title": "What are the RED FLAGS to look out for from Thai Woman?! Part 2",
+      "channel_name": "Mac TV",
+      "channel_slug": "mac-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/26EvaGwVYXQ/hqdefault.jpg",
+      "published_at": "2026-12-11T18:01:28+00:00",
+      "url": "https://www.youtube.com/watch?v=26EvaGwVYXQ"
+    },
+    {
+      "id": "b8bnd48Oido",
+      "title": "PATTAYA IS FULL OF LIFE 🏖️ Real Life On Camera",
+      "channel_name": "BEACH ROAD",
+      "channel_slug": "beach-road-channel",
+      "channel_avatar": "https://yt3.googleusercontent.com/CWW0rQ6f5ZKIE2_T9vOK3Km3eiBJEAdih3hwx_POm5n_uuG8EDZcL7IK7BLoEnWL0F5f7pnm=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/b8bnd48Oido/hqdefault.jpg",
+      "published_at": "2026-12-11T15:00:11+00:00",
+      "url": "https://www.youtube.com/watch?v=b8bnd48Oido"
+    },
     {
       "id": "tK7rNq2zq-Y",
       "title": "Pattaya at 10 PM | Busy Sidewalks from Second Road to Myth Night • Dec 9",
@@ -851,16 +881,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/iOu5dUhEG0c/hqdefault.jpg",
       "published_at": "2026-12-05T06:59:50+00:00",
       "url": "https://www.youtube.com/watch?v=iOu5dUhEG0c"
-    },
-    {
-      "id": "gG4JewprurM",
-      "title": "【4K HDR】Bangkok Huai Khwang Area 🇹🇭 Shopping Street & Night Market Walk",
-      "channel_name": "JWINTHAI",
-      "channel_slug": "jwinthai",
-      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gG4JewprurM/hqdefault.jpg",
-      "published_at": "2026-12-05T00:00:22+00:00",
-      "url": "https://www.youtube.com/watch?v=gG4JewprurM"
     }
   ]
 }
