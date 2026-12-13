@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-13T09:55:45.731Z",
+  "last_updated": "2026-12-13T11:50:20.565Z",
   "total_videos": 89,
   "videos": [
+    {
+      "id": "txWQBjltDpk",
+      "title": "Pattaya Walk | The Avenue Market to Soi Buakhao via Soi Honey",
+      "channel_name": "Vespa Life Thailand",
+      "channel_slug": "vespa-life-thailand",
+      "channel_avatar": "https://yt3.googleusercontent.com/_0ocieqX7Bpx3CZLLsmLCQpq7TMttO_TCmaiSI8z75xbWgW7Q7N9NeHHt8yGUPoEjQwEA19c7hs=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/txWQBjltDpk/hqdefault.jpg",
+      "published_at": "2026-12-13T11:07:54+00:00",
+      "url": "https://www.youtube.com/watch?v=txWQBjltDpk"
+    },
+    {
+      "id": "T6x9KeHRYTQ",
+      "title": "🇹🇭 [4K] Soi Buakhao, Lengkee, Myth Night Town, Second Road, Central Mall -  Pattaya Thailand 2026",
+      "channel_name": "DV Media Pattaya",
+      "channel_slug": "dv-media-pattaya",
+      "channel_avatar": "https://yt3.googleusercontent.com/ugj2a216u5s5JhG4iireKvsOCK9lky14pZHt1tGGRm4I9na4HTsC7_8QRPb6xinI7mb8u4ZD=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/T6x9KeHRYTQ/hqdefault.jpg",
+      "published_at": "2026-12-13T10:30:36+00:00",
+      "url": "https://www.youtube.com/watch?v=T6x9KeHRYTQ"
+    },
     {
       "id": "U8MvN-UBwuA",
       "title": "Pattaya 4K Sunset Walk Beach Road, RUNWAY MARKET, Beautiful Evening Time. Thailand Dec 2026.",
@@ -871,26 +891,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/rYTU3J5aekY/hqdefault.jpg",
       "published_at": "2026-12-06T12:03:47+00:00",
       "url": "https://www.youtube.com/watch?v=rYTU3J5aekY"
-    },
-    {
-      "id": "jOQohPIauzY",
-      "title": "Jomtien during December. Sunsets, Beaches, and fun",
-      "channel_name": "The Pattaya News",
-      "channel_slug": "the-pattaya-news",
-      "channel_avatar": "https://yt3.googleusercontent.com/ED2V0oAQI1iJpeAFvbuEi0wj97DQIsDXma7rxuSOhPxt4wfxf_-hmIINVdUbCWQnBAmfyHavxw=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/jOQohPIauzY/hqdefault.jpg",
-      "published_at": "2026-12-06T10:59:59+00:00",
-      "url": "https://www.youtube.com/watch?v=jOQohPIauzY"
-    },
-    {
-      "id": "BaN5dS1O9es",
-      "title": "🇹🇭 [4K] Soi 7, Soi 8, Beach Road, Second Road - Pattaya Thailand 2026",
-      "channel_name": "DV Media Pattaya",
-      "channel_slug": "dv-media-pattaya",
-      "channel_avatar": "https://yt3.googleusercontent.com/ugj2a216u5s5JhG4iireKvsOCK9lky14pZHt1tGGRm4I9na4HTsC7_8QRPb6xinI7mb8u4ZD=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/BaN5dS1O9es/hqdefault.jpg",
-      "published_at": "2026-12-06T10:30:15+00:00",
-      "url": "https://www.youtube.com/watch?v=BaN5dS1O9es"
     }
   ]
 }
