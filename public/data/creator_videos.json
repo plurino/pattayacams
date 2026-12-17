@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-17T13:59:06.367Z",
-  "total_videos": 82,
+  "last_updated": "2026-12-17T18:55:28.046Z",
+  "total_videos": 81,
   "videos": [
+    {
+      "id": "HRNNYt0RDMA",
+      "title": "PATTAYA Day & Nightlife - Beer Session!",
+      "channel_name": "Settled in SIAM",
+      "channel_slug": "settled-in-siam",
+      "channel_avatar": "https://yt3.googleusercontent.com/hUjrQt2-RhdItsiQsjbsSAKEJIv1tpwpxtB3D-k1GmjsXVdFG20FWwBTLDW6gLQufYZCDiQjmnc=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/HRNNYt0RDMA/hqdefault.jpg",
+      "published_at": "2026-12-17T16:45:35+00:00",
+      "url": "https://www.youtube.com/watch?v=HRNNYt0RDMA"
+    },
     {
       "id": "z8dHZf2V-QA",
       "title": "A Stark Lesson to Every Expat",
@@ -801,26 +811,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/xz16WDg3X2w/hqdefault.jpg",
       "published_at": "2026-12-10T20:45:27+00:00",
       "url": "https://www.youtube.com/watch?v=xz16WDg3X2w"
-    },
-    {
-      "id": "anTNE-1NEXY",
-      "title": "Pattaya officials clear out homeless encampments in abandoned buildings in Pratumnak 5",
-      "channel_name": "The Pattaya News",
-      "channel_slug": "the-pattaya-news",
-      "channel_avatar": "https://yt3.googleusercontent.com/ED2V0oAQI1iJpeAFvbuEi0wj97DQIsDXma7rxuSOhPxt4wfxf_-hmIINVdUbCWQnBAmfyHavxw=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/anTNE-1NEXY/hqdefault.jpg",
-      "published_at": "2026-12-10T18:54:45+00:00",
-      "url": "https://www.youtube.com/watch?v=anTNE-1NEXY"
-    },
-    {
-      "id": "6Zcq8WOuXAE",
-      "title": "KOH LIPE, THAILAND 🇹🇭 The REAL Cost... Was It Worth It?",
-      "channel_name": "Welsh Boy Webby",
-      "channel_slug": "welsh-boy-webby",
-      "channel_avatar": "https://yt3.googleusercontent.com/1wL2fKxZy6Mxi5KZgy_5FU09HIwBXyr-AMsXIlo5C5buRKPJoGor75e_KNbzqD4oyP4n6Qqr=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6Zcq8WOuXAE/hqdefault.jpg",
-      "published_at": "2026-12-10T18:38:40+00:00",
-      "url": "https://www.youtube.com/watch?v=6Zcq8WOuXAE"
     }
   ]
 }
