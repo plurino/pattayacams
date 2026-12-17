@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T18:55:28.046Z",
-  "total_videos": 81,
+  "last_updated": "2026-12-17T22:40:15.339Z",
+  "total_videos": 80,
   "videos": [
     {
       "id": "HRNNYt0RDMA",
@@ -801,16 +801,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/dcaCv6RdBJM/hqdefault.jpg",
       "published_at": "2026-12-11T00:00:29+00:00",
       "url": "https://www.youtube.com/watch?v=dcaCv6RdBJM"
-    },
-    {
-      "id": "xz16WDg3X2w",
-      "title": "0 to 100K Subscribers | A Look Back",
-      "channel_name": "Trae Badd TV",
-      "channel_slug": "trae-badd-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/xz16WDg3X2w/hqdefault.jpg",
-      "published_at": "2026-12-10T20:45:27+00:00",
-      "url": "https://www.youtube.com/watch?v=xz16WDg3X2w"
     }
   ]
 }
