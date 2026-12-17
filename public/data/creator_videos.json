@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-17T11:27:05.163Z",
-  "total_videos": 83,
+  "last_updated": "2026-12-17T13:59:06.367Z",
+  "total_videos": 82,
   "videos": [
+    {
+      "id": "z8dHZf2V-QA",
+      "title": "A Stark Lesson to Every Expat",
+      "channel_name": "NDtvi Thailand",
+      "channel_slug": "ndtvi-thailand",
+      "channel_avatar": "https://yt3.googleusercontent.com/3Y-8EvHSWFMADaSoarlgl9npq8T4FTiU8c7gAsoVAIBfLsSggo0c5TT5mA1A_UhdNlc5pFPnmDs=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/z8dHZf2V-QA/hqdefault.jpg",
+      "published_at": "2026-12-17T12:14:06+00:00",
+      "url": "https://www.youtube.com/watch?v=z8dHZf2V-QA"
+    },
+    {
+      "id": "-EMdIkdbjKs",
+      "title": "Exploring Northern Thailand's Hidden Gems: Nan, Phayao & Chiang Rai",
+      "channel_name": "Travel Glitch",
+      "channel_slug": "travel-glitch",
+      "channel_avatar": "https://yt3.googleusercontent.com/WyZQSOhd2hSV4WHhxEVosiqiPpzVbwo25D67oCIQKr3_Ga2fd9E_8TDyJ7Yv8TuG_DcZKaHJwg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/-EMdIkdbjKs/hqdefault.jpg",
+      "published_at": "2026-12-17T12:00:08+00:00",
+      "url": "https://www.youtube.com/watch?v=-EMdIkdbjKs"
+    },
     {
       "id": "5uzBPYAOFSQ",
       "title": "🇹🇭 [4K] Pattaya Klang Road massage shops - Pattaya Thailand 2026",
@@ -101,16 +121,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/XkkkqPLUcXU/hqdefault.jpg",
       "published_at": "2026-12-16T14:00:16+00:00",
       "url": "https://www.youtube.com/watch?v=XkkkqPLUcXU"
-    },
-    {
-      "id": "-EMdIkdbjKs",
-      "title": "Exploring Northern Thailand's Hidden Gems: Nan, Phayao & Chiang Rai",
-      "channel_name": "Travel Glitch",
-      "channel_slug": "travel-glitch",
-      "channel_avatar": "https://yt3.googleusercontent.com/WyZQSOhd2hSV4WHhxEVosiqiPpzVbwo25D67oCIQKr3_Ga2fd9E_8TDyJ7Yv8TuG_DcZKaHJwg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/-EMdIkdbjKs/hqdefault.jpg",
-      "published_at": "2026-12-16T12:48:14+00:00",
-      "url": "https://www.youtube.com/watch?v=-EMdIkdbjKs"
     },
     {
       "id": "2p4KfQRAZ4o",
@@ -811,26 +821,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/6Zcq8WOuXAE/hqdefault.jpg",
       "published_at": "2026-12-10T18:38:40+00:00",
       "url": "https://www.youtube.com/watch?v=6Zcq8WOuXAE"
-    },
-    {
-      "id": "wwiB_t-n9Ts",
-      "title": "I Hate doing this in Pattaya",
-      "channel_name": "NDtvi Thailand",
-      "channel_slug": "ndtvi-thailand",
-      "channel_avatar": "https://yt3.googleusercontent.com/3Y-8EvHSWFMADaSoarlgl9npq8T4FTiU8c7gAsoVAIBfLsSggo0c5TT5mA1A_UhdNlc5pFPnmDs=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/wwiB_t-n9Ts/hqdefault.jpg",
-      "published_at": "2026-12-10T13:43:41+00:00",
-      "url": "https://www.youtube.com/watch?v=wwiB_t-n9Ts"
-    },
-    {
-      "id": "hFDaZvMF2Qg",
-      "title": "中國遊客持續下滑，劉英俊事件反轉；拳擊教練批評泰國被驅逐，大馬網紅直播帶貨被列黑名單；緬甸採礦致跨境污染，泰國河流重金屬超標！（泰國週刊 385 期 • 社會）",
-      "channel_name": "Kev-in-Thailand",
-      "channel_slug": "kev-in-thailand",
-      "channel_avatar": "https://yt3.googleusercontent.com/Codtgbm9LDBrbLC95y7zvMjRtzxDlXnfuUXWjjxT1lwR4W-wvYLHHfSBIbKtfifePAbfeDww=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/hFDaZvMF2Qg/hqdefault.jpg",
-      "published_at": "2026-12-10T12:00:10+00:00",
-      "url": "https://www.youtube.com/watch?v=hFDaZvMF2Qg"
     }
   ]
 }
