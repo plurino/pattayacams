@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-18T10:42:58.720Z",
+  "last_updated": "2026-12-18T13:39:57.235Z",
   "total_videos": 80,
   "videos": [
+    {
+      "id": "Q-a8uDXaiyo",
+      "title": "Shadow Video Coming Soon!! #pattaya #thailand #traebadd #bangkok #podcast #phuket #kick #modgang",
+      "channel_name": "Trae Badd TV",
+      "channel_slug": "trae-badd-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/Q-a8uDXaiyo/hqdefault.jpg",
+      "published_at": "2026-12-18T13:05:05+00:00",
+      "url": "https://www.youtube.com/watch?v=Q-a8uDXaiyo"
+    },
     {
       "id": "ZWt4McMcZrg",
       "title": "🇹🇭 [4K] Soi Diana, Second Road, Tree Town, Soi Lengkee, Soi 9 - Pattaya Thailand 2026",
@@ -791,16 +801,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/b8bnd48Oido/hqdefault.jpg",
       "published_at": "2026-12-11T15:00:11+00:00",
       "url": "https://www.youtube.com/watch?v=b8bnd48Oido"
-    },
-    {
-      "id": "tK7rNq2zq-Y",
-      "title": "Pattaya at 10 PM | Busy Sidewalks from Second Road to Myth Night • Dec 9",
-      "channel_name": "Vespa Life Thailand",
-      "channel_slug": "vespa-life-thailand",
-      "channel_avatar": "https://yt3.googleusercontent.com/_0ocieqX7Bpx3CZLLsmLCQpq7TMttO_TCmaiSI8z75xbWgW7Q7N9NeHHt8yGUPoEjQwEA19c7hs=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/tK7rNq2zq-Y/hqdefault.jpg",
-      "published_at": "2026-12-11T11:20:28+00:00",
-      "url": "https://www.youtube.com/watch?v=tK7rNq2zq-Y"
     }
   ]
 }
