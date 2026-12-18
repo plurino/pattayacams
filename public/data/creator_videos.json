@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-17T22:40:15.339Z",
+  "last_updated": "2026-12-18T01:47:33.765Z",
   "total_videos": 80,
   "videos": [
+    {
+      "id": "1RHOgYZen5o",
+      "title": "【4K HDR】Bangkok Lunch Rush 🇹🇭 Ruam Sab & SWU Market in Asok",
+      "channel_name": "JWINTHAI",
+      "channel_slug": "jwinthai",
+      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/1RHOgYZen5o/hqdefault.jpg",
+      "published_at": "2026-12-18T00:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=1RHOgYZen5o"
+    },
     {
       "id": "HRNNYt0RDMA",
       "title": "PATTAYA Day & Nightlife - Beer Session!",
@@ -791,16 +801,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/EreOWm7IDkU/hqdefault.jpg",
       "published_at": "2026-12-11T02:00:22+00:00",
       "url": "https://www.youtube.com/watch?v=EreOWm7IDkU"
-    },
-    {
-      "id": "dcaCv6RdBJM",
-      "title": "【4K HDR】Bangkok Evening Rush Hour Walk 🇹🇭 Sutthisan to Huai Khwang",
-      "channel_name": "JWINTHAI",
-      "channel_slug": "jwinthai",
-      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/dcaCv6RdBJM/hqdefault.jpg",
-      "published_at": "2026-12-11T00:00:29+00:00",
-      "url": "https://www.youtube.com/watch?v=dcaCv6RdBJM"
     }
   ]
 }
