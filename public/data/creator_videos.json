@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-18T13:39:57.235Z",
-  "total_videos": 80,
+  "last_updated": "2026-12-18T18:23:47.429Z",
+  "total_videos": 79,
   "videos": [
+    {
+      "id": "6WWB7MQgAsM",
+      "title": "I went to a HUGE Pokémon convention in Bangkok and Won this…",
+      "channel_name": "Mac TV",
+      "channel_slug": "mac-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/6WWB7MQgAsM/hqdefault.jpg",
+      "published_at": "2026-12-18T16:50:45+00:00",
+      "url": "https://www.youtube.com/watch?v=6WWB7MQgAsM"
+    },
     {
       "id": "Q-a8uDXaiyo",
       "title": "Shadow Video Coming Soon!! #pattaya #thailand #traebadd #bangkok #podcast #phuket #kick #modgang",
@@ -733,16 +743,6 @@
       "url": "https://www.youtube.com/watch?v=ldIqCU1xBIU"
     },
     {
-      "id": "DdPgHim-5Rw",
-      "title": "Asking Thai Girls what they REALLY think about Western Men!",
-      "channel_name": "Mac TV",
-      "channel_slug": "mac-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/DdPgHim-5Rw/hqdefault.jpg",
-      "published_at": "2026-12-12T09:32:45+00:00",
-      "url": "https://www.youtube.com/watch?v=DdPgHim-5Rw"
-    },
-    {
       "id": "GuX82LieJ6s",
       "title": "High Quality! Beach Road Pattaya Unforgettable Walk. December 2026",
       "channel_name": "Pattaya 101",
@@ -791,16 +791,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/rBBTsMeqjak/hqdefault.jpg",
       "published_at": "2026-12-12T00:00:33+00:00",
       "url": "https://www.youtube.com/watch?v=rBBTsMeqjak"
-    },
-    {
-      "id": "b8bnd48Oido",
-      "title": "PATTAYA IS FULL OF LIFE 🏖️ Real Life On Camera",
-      "channel_name": "BEACH ROAD",
-      "channel_slug": "beach-road-channel",
-      "channel_avatar": "https://yt3.googleusercontent.com/CWW0rQ6f5ZKIE2_T9vOK3Km3eiBJEAdih3hwx_POm5n_uuG8EDZcL7IK7BLoEnWL0F5f7pnm=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/b8bnd48Oido/hqdefault.jpg",
-      "published_at": "2026-12-11T15:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=b8bnd48Oido"
     }
   ]
 }
