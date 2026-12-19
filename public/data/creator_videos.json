@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-19T09:56:46.961Z",
-  "total_videos": 76,
+  "last_updated": "2026-12-19T12:57:44.751Z",
+  "total_videos": 75,
   "videos": [
+    {
+      "id": "GKsVUryIdeE",
+      "title": "I ate Buffalo Skin 🦬🇹🇭 #thailand #thaifood",
+      "channel_name": "Travel Glitch",
+      "channel_slug": "travel-glitch",
+      "channel_avatar": "https://yt3.googleusercontent.com/WyZQSOhd2hSV4WHhxEVosiqiPpzVbwo25D67oCIQKr3_Ga2fd9E_8TDyJ7Yv8TuG_DcZKaHJwg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i4.ytimg.com/vi/GKsVUryIdeE/hqdefault.jpg",
+      "published_at": "2026-12-19T11:24:37+00:00",
+      "url": "https://www.youtube.com/watch?v=GKsVUryIdeE"
+    },
+    {
+      "id": "8kZnoAfGomQ",
+      "title": "🇹🇭 [4K] Soi 7, Soi 8, Second Road, Pattaya Klang Road - Pattaya Thailand 2026",
+      "channel_name": "DV Media Pattaya",
+      "channel_slug": "dv-media-pattaya",
+      "channel_avatar": "https://yt3.googleusercontent.com/ugj2a216u5s5JhG4iireKvsOCK9lky14pZHt1tGGRm4I9na4HTsC7_8QRPb6xinI7mb8u4ZD=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/8kZnoAfGomQ/hqdefault.jpg",
+      "published_at": "2026-12-19T10:30:26+00:00",
+      "url": "https://www.youtube.com/watch?v=8kZnoAfGomQ"
+    },
     {
       "id": "S8GCUkhsO78",
       "title": "Walking around Pattaya: Pothole, Buakhao, Diana, & Lengkee - December 2026",
@@ -731,36 +751,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/nW3Z0K4Nn3g/hqdefault.jpg",
       "published_at": "2026-12-12T16:01:22+00:00",
       "url": "https://www.youtube.com/watch?v=nW3Z0K4Nn3g"
-    },
-    {
-      "id": "_p9dQeEjNoE",
-      "title": "Pattaya News Update - I'M SELLING!",
-      "channel_name": "NDtvi Thailand",
-      "channel_slug": "ndtvi-thailand",
-      "channel_avatar": "https://yt3.googleusercontent.com/3Y-8EvHSWFMADaSoarlgl9npq8T4FTiU8c7gAsoVAIBfLsSggo0c5TT5mA1A_UhdNlc5pFPnmDs=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/_p9dQeEjNoE/hqdefault.jpg",
-      "published_at": "2026-12-12T12:53:17+00:00",
-      "url": "https://www.youtube.com/watch?v=_p9dQeEjNoE"
-    },
-    {
-      "id": "cHJA1QqBQm0",
-      "title": "🇹🇭 [4K] Soi 7, Soi 8, Second Road - Pattaya Thailand 2026",
-      "channel_name": "DV Media Pattaya",
-      "channel_slug": "dv-media-pattaya",
-      "channel_avatar": "https://yt3.googleusercontent.com/ugj2a216u5s5JhG4iireKvsOCK9lky14pZHt1tGGRm4I9na4HTsC7_8QRPb6xinI7mb8u4ZD=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/cHJA1QqBQm0/hqdefault.jpg",
-      "published_at": "2026-12-12T10:30:37+00:00",
-      "url": "https://www.youtube.com/watch?v=cHJA1QqBQm0"
-    },
-    {
-      "id": "b2wNruAwh1U",
-      "title": "Jensen Huang makes the chips, but apparently, I'm the technology they're after!",
-      "channel_name": "The Tysin Show",
-      "channel_slug": "the-tysin-show",
-      "channel_avatar": "https://yt3.googleusercontent.com/3tMHDr_3VQy3AXy0yW7XsFwHJWBAJj66W8dqKHYTQ3JB9vEX8LbKVhHWjEodtG8TbCcIy9aV0w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/b2wNruAwh1U/hqdefault.jpg",
-      "published_at": "2026-12-12T10:11:56+00:00",
-      "url": "https://www.youtube.com/watch?v=b2wNruAwh1U"
     }
   ]
 }
