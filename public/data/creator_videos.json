@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T12:57:44.751Z",
-  "total_videos": 75,
+  "last_updated": "2026-12-19T17:30:07.950Z",
+  "total_videos": 74,
   "videos": [
     {
       "id": "GKsVUryIdeE",
@@ -741,16 +741,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/ioOqCB5GlWA/hqdefault.jpg",
       "published_at": "2026-12-13T00:00:37+00:00",
       "url": "https://www.youtube.com/watch?v=ioOqCB5GlWA"
-    },
-    {
-      "id": "nW3Z0K4Nn3g",
-      "title": "Just what I needed after a 3 week break from Pattaya",
-      "channel_name": "Welsh Boy Webby",
-      "channel_slug": "welsh-boy-webby",
-      "channel_avatar": "https://yt3.googleusercontent.com/1wL2fKxZy6Mxi5KZgy_5FU09HIwBXyr-AMsXIlo5C5buRKPJoGor75e_KNbzqD4oyP4n6Qqr=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/nW3Z0K4Nn3g/hqdefault.jpg",
-      "published_at": "2026-12-12T16:01:22+00:00",
-      "url": "https://www.youtube.com/watch?v=nW3Z0K4Nn3g"
     }
   ]
 }
