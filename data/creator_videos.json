@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-20T17:45:52.890Z",
+  "last_updated": "2026-12-20T21:09:15.580Z",
   "total_videos": 79,
   "videos": [
+    {
+      "id": "yQ-P61QXtP8",
+      "title": "Pop The Balloon Thailand Season 2",
+      "channel_name": "Trae Badd TV",
+      "channel_slug": "trae-badd-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/yQ-P61QXtP8/hqdefault.jpg",
+      "published_at": "2026-12-20T19:58:00+00:00",
+      "url": "https://www.youtube.com/watch?v=yQ-P61QXtP8"
+    },
     {
       "id": "1q_WX0h1_3A",
       "title": "The Pokémon Collection is Getting bigger!!",
@@ -11,16 +21,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/1q_WX0h1_3A/hqdefault.jpg",
       "published_at": "2026-12-20T16:26:42+00:00",
       "url": "https://www.youtube.com/watch?v=1q_WX0h1_3A"
-    },
-    {
-      "id": "yQ-P61QXtP8",
-      "title": "Pop The Balloon Thailand Season 2",
-      "channel_name": "Trae Badd TV",
-      "channel_slug": "trae-badd-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/yQ-P61QXtP8/hqdefault.jpg",
-      "published_at": "2026-12-20T15:00:14+00:00",
-      "url": "https://www.youtube.com/watch?v=yQ-P61QXtP8"
     },
     {
       "id": "g2qBuqMCqtM",
