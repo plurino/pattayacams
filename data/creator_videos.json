@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-23T11:59:52.027Z",
+  "last_updated": "2026-12-23T14:39:55.611Z",
   "total_videos": 87,
   "videos": [
+    {
+      "id": "Gq_lsgXH0Ds",
+      "title": "4000 US Sailors arrive in Sattahip for December port visit",
+      "channel_name": "The Pattaya News",
+      "channel_slug": "the-pattaya-news",
+      "channel_avatar": "https://yt3.googleusercontent.com/ED2V0oAQI1iJpeAFvbuEi0wj97DQIsDXma7rxuSOhPxt4wfxf_-hmIINVdUbCWQnBAmfyHavxw=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i4.ytimg.com/vi/Gq_lsgXH0Ds/hqdefault.jpg",
+      "published_at": "2026-12-23T13:49:38+00:00",
+      "url": "https://www.youtube.com/watch?v=Gq_lsgXH0Ds"
+    },
+    {
+      "id": "8oZsG1tPtgA",
+      "title": "The Most Hated Man In The Thailand Genre  (Part One)",
+      "channel_name": "Pattaya Joker TV",
+      "channel_slug": "pattaya-joker-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/g1UFe8UV9XnO9syJa2Ayq2Knbg88D0ukIHS4wjd9o0AGwuHNZcPyWLSWAf1oqqkSS7HA6Vcw=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/8oZsG1tPtgA/hqdefault.jpg",
+      "published_at": "2026-12-23T12:40:45+00:00",
+      "url": "https://www.youtube.com/watch?v=8oZsG1tPtgA"
+    },
     {
       "id": "FP0ST7229Ug",
       "title": "Temples in Thailand have clear rules: don't cause a scene, don't be loud. He did both",
@@ -411,16 +431,6 @@
       "thumbnail_url": "https://i4.ytimg.com/vi/ok3_vW1Y7To/hqdefault.jpg",
       "published_at": "2026-12-20T14:11:09+00:00",
       "url": "https://www.youtube.com/watch?v=ok3_vW1Y7To"
-    },
-    {
-      "id": "8oZsG1tPtgA",
-      "title": "The Most Hated Man In The Thailand Genre  (Part One)",
-      "channel_name": "Pattaya Joker TV",
-      "channel_slug": "pattaya-joker-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/g1UFe8UV9XnO9syJa2Ayq2Knbg88D0ukIHS4wjd9o0AGwuHNZcPyWLSWAf1oqqkSS7HA6Vcw=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/8oZsG1tPtgA/hqdefault.jpg",
-      "published_at": "2026-12-20T14:06:41+00:00",
-      "url": "https://www.youtube.com/watch?v=8oZsG1tPtgA"
     },
     {
       "id": "VHagJEpfwt8",
@@ -861,16 +871,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/0Drfo7pfX8w/hqdefault.jpg",
       "published_at": "2026-12-17T00:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=0Drfo7pfX8w"
-    },
-    {
-      "id": "XkkkqPLUcXU",
-      "title": "Living With 2 Thai Girls Is Wild | Vlog #83",
-      "channel_name": "Trae Badd TV",
-      "channel_slug": "trae-badd-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/XkkkqPLUcXU/hqdefault.jpg",
-      "published_at": "2026-12-16T14:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=XkkkqPLUcXU"
     }
   ]
 }
