@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-22T20:41:46.860Z",
+  "last_updated": "2026-12-23T00:47:12.769Z",
   "total_videos": 82,
   "videos": [
+    {
+      "id": "dMeXeeI_wGM",
+      "title": "【4K HDR】Bangkok SIAM Shopping Street 🇹🇭 MBK Center to Siam Paragon",
+      "channel_name": "JWINTHAI",
+      "channel_slug": "jwinthai",
+      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/dMeXeeI_wGM/hqdefault.jpg",
+      "published_at": "2026-12-23T00:00:30+00:00",
+      "url": "https://www.youtube.com/watch?v=dMeXeeI_wGM"
+    },
     {
       "id": "LvBCVro4Xfk",
       "title": "What Did She Say? #pattaya #thailand #traebadd #bangkok #podcast #funny #phuket #irl #kick #twitch",
@@ -811,16 +821,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/8I1mL-T8EqM/hqdefault.jpg",
       "published_at": "2026-12-16T02:00:30+00:00",
       "url": "https://www.youtube.com/watch?v=8I1mL-T8EqM"
-    },
-    {
-      "id": "O2p84H-Xmvk",
-      "title": "Why Fuzhou Is The Most Beautiful City You’ve Never Heard Of",
-      "channel_name": "Walk East",
-      "channel_slug": "walk-east",
-      "channel_avatar": "https://yt3.googleusercontent.com/ZYTU0Rr4aTNKKi6XWjBMk38_Qb13ULfXgM2JxgZo6N6mKNUff6YP13-dogqXUM-unjcy6TJeUA8=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/O2p84H-Xmvk/hqdefault.jpg",
-      "published_at": "2026-12-16T00:16:35+00:00",
-      "url": "https://www.youtube.com/watch?v=O2p84H-Xmvk"
     }
   ]
 }
