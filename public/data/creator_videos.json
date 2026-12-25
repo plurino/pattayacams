@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-24T20:16:33.272Z",
+  "last_updated": "2026-12-25T00:33:18.432Z",
   "total_videos": 90,
   "videos": [
+    {
+      "id": "Ps_ZAMm-GtQ",
+      "title": "【4K HDR】Bangkok Asok Area 🇹🇭 Lunch Hour | Soi Cowboy & Sukhumvit Road",
+      "channel_name": "JWINTHAI",
+      "channel_slug": "jwinthai",
+      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/Ps_ZAMm-GtQ/hqdefault.jpg",
+      "published_at": "2026-12-25T00:00:29+00:00",
+      "url": "https://www.youtube.com/watch?v=Ps_ZAMm-GtQ"
+    },
     {
       "id": "Sap_YyiuDVI",
       "title": "The Night Before Christmas on Soi 6! 🎄 Pattaya LIVE | TheTysinShow",
@@ -891,16 +901,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/9XrXQrmdH1U/hqdefault.jpg",
       "published_at": "2026-12-18T02:00:11+00:00",
       "url": "https://www.youtube.com/watch?v=9XrXQrmdH1U"
-    },
-    {
-      "id": "1RHOgYZen5o",
-      "title": "【4K HDR】Bangkok Lunch Rush 🇹🇭 Ruam Sab & SWU Market in Asok",
-      "channel_name": "JWINTHAI",
-      "channel_slug": "jwinthai",
-      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/1RHOgYZen5o/hqdefault.jpg",
-      "published_at": "2026-12-18T00:00:20+00:00",
-      "url": "https://www.youtube.com/watch?v=1RHOgYZen5o"
     }
   ]
 }
