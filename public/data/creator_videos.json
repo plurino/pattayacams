@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T11:56:51.507Z",
-  "total_videos": 89,
+  "last_updated": "2026-12-25T14:32:36.105Z",
+  "total_videos": 88,
   "videos": [
     {
       "id": "WMgz7Gmrb0c",
@@ -881,16 +881,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/a1Z1UPVkUCs/hqdefault.jpg",
       "published_at": "2026-12-19T03:03:59+00:00",
       "url": "https://www.youtube.com/watch?v=a1Z1UPVkUCs"
-    },
-    {
-      "id": "Q-a8uDXaiyo",
-      "title": "Shadow Video Coming Soon!! #pattaya #thailand #traebadd #bangkok #podcast #phuket #kick #modgang",
-      "channel_name": "Trae Badd TV",
-      "channel_slug": "trae-badd-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/Q-a8uDXaiyo/hqdefault.jpg",
-      "published_at": "2026-12-18T13:05:05+00:00",
-      "url": "https://www.youtube.com/watch?v=Q-a8uDXaiyo"
     }
   ]
 }
