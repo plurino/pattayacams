@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-30T14:53:36.311Z",
+  "last_updated": "2026-12-30T21:04:29.154Z",
   "total_videos": 88,
   "videos": [
+    {
+      "id": "UQq1VEockq4",
+      "title": "I tried the FANCIEST Christmas Dinner in Thailand?!",
+      "channel_name": "Mac TV",
+      "channel_slug": "mac-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UQq1VEockq4/hqdefault.jpg",
+      "published_at": "2026-12-30T20:37:35+00:00",
+      "url": "https://www.youtube.com/watch?v=UQq1VEockq4"
+    },
+    {
+      "id": "z2ZIpiIYq0A",
+      "title": "You will NOT Believe who turned up at My Bar on Christmas Day!",
+      "channel_name": "Mac TV",
+      "channel_slug": "mac-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/z2ZIpiIYq0A/hqdefault.jpg",
+      "published_at": "2026-12-30T16:30:52+00:00",
+      "url": "https://www.youtube.com/watch?v=z2ZIpiIYq0A"
+    },
+    {
+      "id": "JAHWhFtgafc",
+      "title": "One crazy night at my Bar in Thailand?!",
+      "channel_name": "Mac TV",
+      "channel_slug": "mac-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/JAHWhFtgafc/hqdefault.jpg",
+      "published_at": "2026-12-30T14:54:24+00:00",
+      "url": "https://www.youtube.com/watch?v=JAHWhFtgafc"
+    },
     {
       "id": "3T8fbr-Kvg8",
       "title": "She was NOT a Fan of the brussel sprouts..",
@@ -293,16 +323,6 @@
       "url": "https://www.youtube.com/watch?v=7AWG0oasumw"
     },
     {
-      "id": "vTvtM66TVoo",
-      "title": "Christmas in Thailand | it Didn't Go to Plan! (Here's Why?)",
-      "channel_name": "Mac TV",
-      "channel_slug": "mac-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/vTvtM66TVoo/hqdefault.jpg",
-      "published_at": "2026-12-29T09:00:04+00:00",
-      "url": "https://www.youtube.com/watch?v=vTvtM66TVoo"
-    },
-    {
       "id": "-tbhyAllCmc",
       "title": "Payments",
       "channel_name": "Thailand Rob",
@@ -321,16 +341,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/AG2Tl7aArLQ/hqdefault.jpg",
       "published_at": "2026-12-29T00:00:11+00:00",
       "url": "https://www.youtube.com/watch?v=AG2Tl7aArLQ"
-    },
-    {
-      "id": "I4dsQIMpeJg",
-      "title": "I Spent 4 Years Living in Thailand! (Was it Worth it?)",
-      "channel_name": "Mac TV",
-      "channel_slug": "mac-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/I4dsQIMpeJg/hqdefault.jpg",
-      "published_at": "2026-12-28T18:17:43+00:00",
-      "url": "https://www.youtube.com/watch?v=I4dsQIMpeJg"
     },
     {
       "id": "sq93lKEn_mg",
@@ -421,16 +431,6 @@
       "thumbnail_url": "https://i3.ytimg.com/vi/nGZ4ubxr5ok/hqdefault.jpg",
       "published_at": "2026-12-27T20:02:51+00:00",
       "url": "https://www.youtube.com/watch?v=nGZ4ubxr5ok"
-    },
-    {
-      "id": "TVJjK7Hs2Ac",
-      "title": "How much do you REALLY need to be RICH in Thailand?!",
-      "channel_name": "Mac TV",
-      "channel_slug": "mac-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/oSFiARQTu2FbqFOLPVtIROpM-sPXcE_g-T8hrfJXj0QO-ATDEtOcUIsFaq0B-_fPeAMBR1A-FxQ=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i1.ytimg.com/vi/TVJjK7Hs2Ac/hqdefault.jpg",
-      "published_at": "2026-12-27T19:34:28+00:00",
-      "url": "https://www.youtube.com/watch?v=TVJjK7Hs2Ac"
     },
     {
       "id": "wm1mOh80Dyk",
