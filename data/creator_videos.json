@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-31T15:05:03.096Z",
+  "last_updated": "2026-12-31T21:23:51.912Z",
   "total_videos": 86,
   "videos": [
+    {
+      "id": "byyqEy81ZQo",
+      "title": "This is Pattaya Beach on New Year's Eve 2026.",
+      "channel_name": "The Pattaya News",
+      "channel_slug": "the-pattaya-news",
+      "channel_avatar": "https://yt3.googleusercontent.com/ED2V0oAQI1iJpeAFvbuEi0wj97DQIsDXma7rxuSOhPxt4wfxf_-hmIINVdUbCWQnBAmfyHavxw=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/byyqEy81ZQo/hqdefault.jpg",
+      "published_at": "2026-12-31T20:58:52+00:00",
+      "url": "https://www.youtube.com/watch?v=byyqEy81ZQo"
+    },
+    {
+      "id": "phzhrGxWAkk",
+      "title": "day 1 of 365 streaming everyday 2027",
+      "channel_name": "Trae Badd TV",
+      "channel_slug": "trae-badd-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i1.ytimg.com/vi/phzhrGxWAkk/hqdefault.jpg",
+      "published_at": "2026-12-31T20:50:55+00:00",
+      "url": "https://www.youtube.com/watch?v=phzhrGxWAkk"
+    },
+    {
+      "id": "-uCiGimtdbg",
+      "title": "happynew year so you all in 2027",
+      "channel_name": "Welsh Boy Webby",
+      "channel_slug": "welsh-boy-webby",
+      "channel_avatar": "https://yt3.googleusercontent.com/1wL2fKxZy6Mxi5KZgy_5FU09HIwBXyr-AMsXIlo5C5buRKPJoGor75e_KNbzqD4oyP4n6Qqr=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i2.ytimg.com/vi/-uCiGimtdbg/hqdefault.jpg",
+      "published_at": "2026-12-31T17:50:17+00:00",
+      "url": "https://www.youtube.com/watch?v=-uCiGimtdbg"
+    },
     {
       "id": "JFFeZ7b0hAU",
       "title": "Walking around Pattaya: Honey, Buakhao, Diana  & Second Road - December 2026",
@@ -831,36 +861,6 @@
       "thumbnail_url": "https://i1.ytimg.com/vi/Ps_ZAMm-GtQ/hqdefault.jpg",
       "published_at": "2026-12-25T00:00:29+00:00",
       "url": "https://www.youtube.com/watch?v=Ps_ZAMm-GtQ"
-    },
-    {
-      "id": "Sap_YyiuDVI",
-      "title": "The Night Before Christmas on Soi 6! 🎄 Pattaya LIVE | TheTysinShow",
-      "channel_name": "The Tysin Show",
-      "channel_slug": "the-tysin-show",
-      "channel_avatar": "https://yt3.googleusercontent.com/3tMHDr_3VQy3AXy0yW7XsFwHJWBAJj66W8dqKHYTQ3JB9vEX8LbKVhHWjEodtG8TbCcIy9aV0w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i4.ytimg.com/vi/Sap_YyiuDVI/hqdefault.jpg",
-      "published_at": "2026-12-24T19:45:01+00:00",
-      "url": "https://www.youtube.com/watch?v=Sap_YyiuDVI"
-    },
-    {
-      "id": "JoLxcS1284M",
-      "title": "The Night Before Christmas on Soi 6! 🎄 Pattaya LIVE | TheTysinShow 📱",
-      "channel_name": "The Tysin Show",
-      "channel_slug": "the-tysin-show",
-      "channel_avatar": "https://yt3.googleusercontent.com/3tMHDr_3VQy3AXy0yW7XsFwHJWBAJj66W8dqKHYTQ3JB9vEX8LbKVhHWjEodtG8TbCcIy9aV0w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/JoLxcS1284M/hqdefault.jpg",
-      "published_at": "2026-12-24T19:40:51+00:00",
-      "url": "https://www.youtube.com/watch?v=JoLxcS1284M"
-    },
-    {
-      "id": "uaeq6mry-5c",
-      "title": "merry Christmas",
-      "channel_name": "Welsh Boy Webby",
-      "channel_slug": "welsh-boy-webby",
-      "channel_avatar": "https://yt3.googleusercontent.com/1wL2fKxZy6Mxi5KZgy_5FU09HIwBXyr-AMsXIlo5C5buRKPJoGor75e_KNbzqD4oyP4n6Qqr=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/uaeq6mry-5c/hqdefault.jpg",
-      "published_at": "2026-12-24T15:28:28+00:00",
-      "url": "https://www.youtube.com/watch?v=uaeq6mry-5c"
     }
   ]
 }
