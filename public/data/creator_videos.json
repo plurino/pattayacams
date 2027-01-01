@@ -1,7 +1,27 @@
 {
-  "last_updated": "2027-01-01T14:33:12.620Z",
+  "last_updated": "2027-01-01T15:37:36.795Z",
   "total_videos": 83,
   "videos": [
+    {
+      "id": "fD0ng-cUUpk",
+      "title": "Day 1 of 365 Streaming Everyday in 2027",
+      "channel_name": "Trae Badd TV",
+      "channel_slug": "trae-badd-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/fD0ng-cUUpk/hqdefault.jpg",
+      "published_at": "2027-01-01T15:07:57+00:00",
+      "url": "https://www.youtube.com/watch?v=fD0ng-cUUpk"
+    },
+    {
+      "id": "fk7OBLAk7eM",
+      "title": "Using ChatGPT 6.3 Astra to Talk to my Thai Girlfriend",
+      "channel_name": "Trae Badd TV",
+      "channel_slug": "trae-badd-tv",
+      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i3.ytimg.com/vi/fk7OBLAk7eM/hqdefault.jpg",
+      "published_at": "2027-01-01T14:58:17+00:00",
+      "url": "https://www.youtube.com/watch?v=fk7OBLAk7eM"
+    },
     {
       "id": "PG6pggPRZsw",
       "title": "Life in 2030 Will Be Amazing 🤖",
@@ -71,16 +91,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/m15iAaEVZo0/hqdefault.jpg",
       "published_at": "2027-01-01T06:00:17+00:00",
       "url": "https://www.youtube.com/watch?v=m15iAaEVZo0"
-    },
-    {
-      "id": "fD0ng-cUUpk",
-      "title": "Day 1 of 365 Streaming Everyday in 2027",
-      "channel_name": "Trae Badd TV",
-      "channel_slug": "trae-badd-tv",
-      "channel_avatar": "https://yt3.googleusercontent.com/YnO5xc6T7pk1Q_nnG5ruJbMOBqHi_YBRWLsAxO_4de-xBE_Dr1qoDnJ407dfBd2m_0CBLYL5yg=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i3.ytimg.com/vi/fD0ng-cUUpk/hqdefault.jpg",
-      "published_at": "2027-01-01T05:02:44+00:00",
-      "url": "https://www.youtube.com/watch?v=fD0ng-cUUpk"
     },
     {
       "id": "I6TsdOIvsOQ",
@@ -821,16 +831,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/UZFJioAdHnY/hqdefault.jpg",
       "published_at": "2026-12-25T18:04:28+00:00",
       "url": "https://www.youtube.com/watch?v=UZFJioAdHnY"
-    },
-    {
-      "id": "m0Epq-K1Xg4",
-      "title": "Christmas day meal with my family in Pattaya. #pattaya #christmasabroad #christmasinthailand #christ",
-      "channel_name": "Dan About Thailand",
-      "channel_slug": "dan-about-thailand",
-      "channel_avatar": "https://yt3.googleusercontent.com/Yyj8-Dsl31kWZGfIFv8KbVT9BfXbzvKHKNyE8VddmTPXz4bpUB1t8iXSU4KJKZFdyME1bzhjkOk=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/m0Epq-K1Xg4/hqdefault.jpg",
-      "published_at": "2026-12-25T15:30:08+00:00",
-      "url": "https://www.youtube.com/watch?v=m0Epq-K1Xg4"
     }
   ]
 }
