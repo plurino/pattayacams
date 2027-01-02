@@ -1,7 +1,27 @@
 {
-  "last_updated": "2027-01-01T21:49:48.260Z",
-  "total_videos": 83,
+  "last_updated": "2027-01-02T02:26:06.581Z",
+  "total_videos": 84,
   "videos": [
+    {
+      "id": "SpdBRQUYa5E",
+      "title": "When should you come to Pattaya, High or Low Season ?",
+      "channel_name": "Everything Pattaya",
+      "channel_slug": "everything-pattaya",
+      "channel_avatar": "https://yt3.googleusercontent.com/ytc/AIdro_m4uLkSA24Sg_pCFTDGGu77nuKXc5CcWM6ipNH-TPtmIQ=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i4.ytimg.com/vi/SpdBRQUYa5E/hqdefault.jpg",
+      "published_at": "2027-01-02T02:00:16+00:00",
+      "url": "https://www.youtube.com/watch?v=SpdBRQUYa5E"
+    },
+    {
+      "id": "3PvsUShkR48",
+      "title": "🇹🇭 [4K] Pattaya Klang Road massage shops - Pattaya Thailand 2026",
+      "channel_name": "DV Media Pattaya",
+      "channel_slug": "dv-media-pattaya",
+      "channel_avatar": "https://yt3.googleusercontent.com/ugj2a216u5s5JhG4iireKvsOCK9lky14pZHt1tGGRm4I9na4HTsC7_8QRPb6xinI7mb8u4ZD=s900-c-k-c0x00ffffff-no-rj",
+      "thumbnail_url": "https://i4.ytimg.com/vi/3PvsUShkR48/hqdefault.jpg",
+      "published_at": "2027-01-01T22:30:29+00:00",
+      "url": "https://www.youtube.com/watch?v=3PvsUShkR48"
+    },
     {
       "id": "YzcaQzOFQx0",
       "title": "I Forgot I Was Talking to an AI..😳🤯",
@@ -821,16 +841,6 @@
       "thumbnail_url": "https://i2.ytimg.com/vi/9x-kQqIU1hQ/hqdefault.jpg",
       "published_at": "2026-12-26T09:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=9x-kQqIU1hQ"
-    },
-    {
-      "id": "A8iMhp0QsOE",
-      "title": "【4K HDR】Bangkok Ari 🇹🇭 Exploring One of Bangkok’s Popular Neighborhoods",
-      "channel_name": "JWINTHAI",
-      "channel_slug": "jwinthai",
-      "channel_avatar": "https://yt3.googleusercontent.com/vrDpU7p6Kfk6gy37xaRu9ovhYrpaRR4vkNKoc0K84Q2A0HYi5mvSju7BOFA_KwbJKoRctumoT7w=s900-c-k-c0x00ffffff-no-rj",
-      "thumbnail_url": "https://i2.ytimg.com/vi/A8iMhp0QsOE/hqdefault.jpg",
-      "published_at": "2026-12-26T00:00:33+00:00",
-      "url": "https://www.youtube.com/watch?v=A8iMhp0QsOE"
     }
   ]
 }
